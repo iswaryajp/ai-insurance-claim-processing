@@ -1,0 +1,1323 @@
+[
+  {
+    "claim_number": "CLM-HIST-00037",
+    "member_id": "PT_15075",
+    "policy_number": "MED-GLD-3592974",
+    "claim_type": "CMS1500",
+    "service_from": "2023-12-22",
+    "service_thru": "2023-12-22",
+    "provider_npi": "NPI-3847561029",
+    "facility": "University of Chicago Medical Center",
+    "icd_primary": "I25.10",
+    "cpt_codes": [
+      "71046",
+      "36415",
+      "80053"
+    ],
+    "total_charge": 220.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00032",
+    "member_id": "PT_16658",
+    "policy_number": "MED-SLV-5437001",
+    "claim_type": "CMS1500",
+    "service_from": "2024-08-13",
+    "service_thru": "2024-08-13",
+    "provider_npi": "NPI-2938475610",
+    "facility": "University of Chicago Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "99214"
+    ],
+    "total_charge": 185.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00023",
+    "member_id": "PT_17665",
+    "policy_number": "MED-SLV-3762152",
+    "claim_type": "CMS1500",
+    "service_from": "2024-12-25",
+    "service_thru": "2024-12-25",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Advocate Illinois Masonic Medical Center",
+    "icd_primary": "M54.5",
+    "cpt_codes": [
+      "93000",
+      "85025",
+      "36415"
+    ],
+    "total_charge": 185.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00003",
+    "member_id": "PT_19116",
+    "policy_number": "MED-GLD-6770619",
+    "claim_type": "CMS1500",
+    "service_from": "2024-01-29",
+    "service_thru": "2024-01-29",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "G43.909",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00002",
+    "member_id": "PT_19116",
+    "policy_number": "MED-GLD-6770619",
+    "claim_type": "CMS1500",
+    "service_from": "2024-03-17",
+    "service_thru": "2024-03-17",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "G43.909",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00004",
+    "member_id": "PT_19116",
+    "policy_number": "MED-GLD-6770619",
+    "claim_type": "CMS1500",
+    "service_from": "2025-02-09",
+    "service_thru": "2025-02-09",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "G43.909",
+    "cpt_codes": [
+      "99213"
+    ],
+    "total_charge": 120.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00001",
+    "member_id": "PT_19116",
+    "policy_number": "MED-GLD-6770619",
+    "claim_type": "CMS1500",
+    "service_from": "2025-07-29",
+    "service_thru": "2025-07-29",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "G43.909",
+    "cpt_codes": [
+      "71046"
+    ],
+    "total_charge": 110.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00005",
+    "member_id": "PT_19116",
+    "policy_number": "MED-GLD-6770619",
+    "claim_type": "UB04",
+    "service_from": "2025-11-30",
+    "service_thru": "2025-12-03",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "I25.10",
+    "cpt_codes": [],
+    "total_charge": 3750.0,
+    "status": "PAID",
+    "note": "prior inpatient admission"
+  },
+  {
+    "claim_number": "CLM-HIST-00012",
+    "member_id": "PT_20322",
+    "policy_number": "MED-GLD-3564217",
+    "claim_type": "CMS1500",
+    "service_from": "2024-06-27",
+    "service_thru": "2024-06-27",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00013",
+    "member_id": "PT_20322",
+    "policy_number": "MED-GLD-3564217",
+    "claim_type": "CMS1500",
+    "service_from": "2025-05-10",
+    "service_thru": "2025-05-10",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "99213",
+      "36415",
+      "99214"
+    ],
+    "total_charge": 340.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00025",
+    "member_id": "PT_20745",
+    "policy_number": "MED-GLD-1954280",
+    "claim_type": "CMS1500",
+    "service_from": "2023-11-25",
+    "service_thru": "2023-11-25",
+    "provider_npi": "NPI-2938475610",
+    "facility": "University of Chicago Medical Center",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00024",
+    "member_id": "PT_20745",
+    "policy_number": "MED-GLD-1954280",
+    "claim_type": "CMS1500",
+    "service_from": "2023-12-03",
+    "service_thru": "2023-12-03",
+    "provider_npi": "NPI-2938475610",
+    "facility": "University of Chicago Medical Center",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "80053"
+    ],
+    "total_charge": 75.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00027",
+    "member_id": "PT_20745",
+    "policy_number": "MED-GLD-1954280",
+    "claim_type": "CMS1500",
+    "service_from": "2024-02-02",
+    "service_thru": "2024-02-02",
+    "provider_npi": "NPI-2938475610",
+    "facility": "University of Chicago Medical Center",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "93000"
+    ],
+    "total_charge": 95.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00026",
+    "member_id": "PT_20745",
+    "policy_number": "MED-GLD-1954280",
+    "claim_type": "CMS1500",
+    "service_from": "2024-07-26",
+    "service_thru": "2024-07-26",
+    "provider_npi": "NPI-2938475610",
+    "facility": "University of Chicago Medical Center",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "99213",
+      "99214"
+    ],
+    "total_charge": 305.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00041",
+    "member_id": "PT_24208",
+    "policy_number": "MED-SLV-7685149",
+    "claim_type": "CMS1500",
+    "service_from": "2024-02-29",
+    "service_thru": "2024-02-29",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "E11.9",
+    "cpt_codes": [
+      "99213",
+      "71046",
+      "93000"
+    ],
+    "total_charge": 325.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00040",
+    "member_id": "PT_24208",
+    "policy_number": "MED-SLV-7685149",
+    "claim_type": "CMS1500",
+    "service_from": "2024-07-13",
+    "service_thru": "2024-07-13",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "E11.9",
+    "cpt_codes": [
+      "99214",
+      "99213"
+    ],
+    "total_charge": 305.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00038",
+    "member_id": "PT_24208",
+    "policy_number": "MED-SLV-7685149",
+    "claim_type": "CMS1500",
+    "service_from": "2024-10-28",
+    "service_thru": "2024-10-28",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "E11.9",
+    "cpt_codes": [
+      "93000",
+      "80053"
+    ],
+    "total_charge": 170.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00039",
+    "member_id": "PT_24208",
+    "policy_number": "MED-SLV-7685149",
+    "claim_type": "CMS1500",
+    "service_from": "2024-12-10",
+    "service_thru": "2024-12-10",
+    "provider_npi": "NPI-5610293847",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "E11.9",
+    "cpt_codes": [
+      "99213"
+    ],
+    "total_charge": 120.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00060",
+    "member_id": "PT_24993",
+    "policy_number": "MED-GLD-6871360",
+    "claim_type": "CMS1500",
+    "service_from": "2023-06-09",
+    "service_thru": "2023-06-09",
+    "provider_npi": "NPI-2938475610",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "F32.1",
+    "cpt_codes": [
+      "80053"
+    ],
+    "total_charge": 75.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00061",
+    "member_id": "PT_24993",
+    "policy_number": "MED-GLD-6871360",
+    "claim_type": "CMS1500",
+    "service_from": "2023-11-05",
+    "service_thru": "2023-11-05",
+    "provider_npi": "NPI-2938475610",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "F32.1",
+    "cpt_codes": [
+      "71046"
+    ],
+    "total_charge": 110.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00052",
+    "member_id": "PT_30028",
+    "policy_number": "MED-GLD-5013879",
+    "claim_type": "CMS1500",
+    "service_from": "2025-01-09",
+    "service_thru": "2025-01-09",
+    "provider_npi": "NPI-8374651029",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "I25.10",
+    "cpt_codes": [
+      "93000",
+      "99214"
+    ],
+    "total_charge": 280.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00053",
+    "member_id": "PT_30028",
+    "policy_number": "MED-GLD-5013879",
+    "claim_type": "CMS1500",
+    "service_from": "2025-02-19",
+    "service_thru": "2025-02-19",
+    "provider_npi": "NPI-8374651029",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "I25.10",
+    "cpt_codes": [
+      "80053",
+      "85025",
+      "99213"
+    ],
+    "total_charge": 250.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00015",
+    "member_id": "PT_39451",
+    "policy_number": "MED-SLV-5446912",
+    "claim_type": "CMS1500",
+    "service_from": "2024-06-22",
+    "service_thru": "2024-06-22",
+    "provider_npi": "NPI-7293847561",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "I10",
+    "cpt_codes": [
+      "99214",
+      "71046"
+    ],
+    "total_charge": 295.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00014",
+    "member_id": "PT_39451",
+    "policy_number": "MED-SLV-5446912",
+    "claim_type": "CMS1500",
+    "service_from": "2024-08-10",
+    "service_thru": "2024-08-10",
+    "provider_npi": "NPI-7293847561",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "I10",
+    "cpt_codes": [
+      "36415",
+      "80053"
+    ],
+    "total_charge": 110.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00017",
+    "member_id": "PT_39451",
+    "policy_number": "MED-SLV-5446912",
+    "claim_type": "CMS1500",
+    "service_from": "2024-08-24",
+    "service_thru": "2024-08-24",
+    "provider_npi": "NPI-7293847561",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "I10",
+    "cpt_codes": [
+      "80053",
+      "85025",
+      "71046"
+    ],
+    "total_charge": 240.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00016",
+    "member_id": "PT_39451",
+    "policy_number": "MED-SLV-5446912",
+    "claim_type": "CMS1500",
+    "service_from": "2024-10-21",
+    "service_thru": "2024-10-21",
+    "provider_npi": "NPI-7293847561",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "I10",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00072",
+    "member_id": "PT_39816",
+    "policy_number": "MED-GLD-3005795",
+    "claim_type": "CMS1500",
+    "service_from": "2023-08-07",
+    "service_thru": "2023-08-07",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "99213",
+      "80053",
+      "99214"
+    ],
+    "total_charge": 380.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00073",
+    "member_id": "PT_39816",
+    "policy_number": "MED-GLD-3005795",
+    "claim_type": "CMS1500",
+    "service_from": "2025-01-20",
+    "service_thru": "2025-01-20",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "99214"
+    ],
+    "total_charge": 185.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00076",
+    "member_id": "PT_41439",
+    "policy_number": "MED-SLV-9767312",
+    "claim_type": "CMS1500",
+    "service_from": "2024-05-20",
+    "service_thru": "2024-05-20",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "71046"
+    ],
+    "total_charge": 110.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00075",
+    "member_id": "PT_41439",
+    "policy_number": "MED-SLV-9767312",
+    "claim_type": "CMS1500",
+    "service_from": "2024-11-11",
+    "service_thru": "2024-11-11",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "99213",
+      "99214",
+      "93000"
+    ],
+    "total_charge": 400.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00077",
+    "member_id": "PT_41439",
+    "policy_number": "MED-SLV-9767312",
+    "claim_type": "CMS1500",
+    "service_from": "2024-11-19",
+    "service_thru": "2024-11-19",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "80053",
+      "36415",
+      "99213"
+    ],
+    "total_charge": 230.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00078",
+    "member_id": "PT_41439",
+    "policy_number": "MED-SLV-9767312",
+    "claim_type": "CMS1500",
+    "service_from": "2024-12-25",
+    "service_thru": "2024-12-25",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "85025",
+      "36415"
+    ],
+    "total_charge": 90.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00066",
+    "member_id": "PT_45400",
+    "policy_number": "MED-GLD-6724909",
+    "claim_type": "CMS1500",
+    "service_from": "2024-11-02",
+    "service_thru": "2024-11-02",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "G43.909",
+    "cpt_codes": [
+      "93000",
+      "99213",
+      "36415"
+    ],
+    "total_charge": 250.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00028",
+    "member_id": "PT_47353",
+    "policy_number": "MED-GLD-8670955",
+    "claim_type": "CMS1500",
+    "service_from": "2023-12-31",
+    "service_thru": "2023-12-31",
+    "provider_npi": "NPI-2938475610",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "99214"
+    ],
+    "total_charge": 185.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00029",
+    "member_id": "PT_47353",
+    "policy_number": "MED-GLD-8670955",
+    "claim_type": "CMS1500",
+    "service_from": "2024-02-18",
+    "service_thru": "2024-02-18",
+    "provider_npi": "NPI-2938475610",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "36415",
+      "85025"
+    ],
+    "total_charge": 90.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00031",
+    "member_id": "PT_47353",
+    "policy_number": "MED-GLD-8670955",
+    "claim_type": "CMS1500",
+    "service_from": "2024-08-10",
+    "service_thru": "2024-08-10",
+    "provider_npi": "NPI-2938475610",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "80053",
+      "85025",
+      "71046"
+    ],
+    "total_charge": 240.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00030",
+    "member_id": "PT_47353",
+    "policy_number": "MED-GLD-8670955",
+    "claim_type": "CMS1500",
+    "service_from": "2025-01-02",
+    "service_thru": "2025-01-02",
+    "provider_npi": "NPI-2938475610",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "71046",
+      "36415"
+    ],
+    "total_charge": 145.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00042",
+    "member_id": "PT_50538",
+    "policy_number": "MED-GLD-1744682",
+    "claim_type": "CMS1500",
+    "service_from": "2024-03-09",
+    "service_thru": "2024-03-09",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "N39.0",
+    "cpt_codes": [
+      "99213",
+      "71046",
+      "99214"
+    ],
+    "total_charge": 415.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00058",
+    "member_id": "PT_54236",
+    "policy_number": "MED-GLD-1452421",
+    "claim_type": "CMS1500",
+    "service_from": "2024-04-09",
+    "service_thru": "2024-04-09",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "36415",
+      "99213",
+      "80053"
+    ],
+    "total_charge": 230.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00059",
+    "member_id": "PT_54236",
+    "policy_number": "MED-GLD-1452421",
+    "claim_type": "CMS1500",
+    "service_from": "2024-08-29",
+    "service_thru": "2024-08-29",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "J18.9",
+    "cpt_codes": [
+      "99213",
+      "93000",
+      "71046"
+    ],
+    "total_charge": 325.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00069",
+    "member_id": "PT_55056",
+    "policy_number": "MED-SLV-8987516",
+    "claim_type": "CMS1500",
+    "service_from": "2023-03-28",
+    "service_thru": "2023-03-28",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "N39.0",
+    "cpt_codes": [
+      "71046",
+      "99214"
+    ],
+    "total_charge": 295.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00071",
+    "member_id": "PT_55056",
+    "policy_number": "MED-SLV-8987516",
+    "claim_type": "CMS1500",
+    "service_from": "2023-04-25",
+    "service_thru": "2023-04-25",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "N39.0",
+    "cpt_codes": [
+      "71046",
+      "36415"
+    ],
+    "total_charge": 145.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00070",
+    "member_id": "PT_55056",
+    "policy_number": "MED-SLV-8987516",
+    "claim_type": "CMS1500",
+    "service_from": "2024-08-04",
+    "service_thru": "2024-08-04",
+    "provider_npi": "NPI-8374651029",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "N39.0",
+    "cpt_codes": [
+      "85025",
+      "80053",
+      "36415"
+    ],
+    "total_charge": 165.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00033",
+    "member_id": "PT_57795",
+    "policy_number": "MED-GLD-8175395",
+    "claim_type": "CMS1500",
+    "service_from": "2023-04-02",
+    "service_thru": "2023-04-02",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00035",
+    "member_id": "PT_57795",
+    "policy_number": "MED-GLD-8175395",
+    "claim_type": "CMS1500",
+    "service_from": "2023-09-23",
+    "service_thru": "2023-09-23",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "85025",
+      "36415",
+      "93000"
+    ],
+    "total_charge": 185.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00036",
+    "member_id": "PT_57795",
+    "policy_number": "MED-GLD-8175395",
+    "claim_type": "CMS1500",
+    "service_from": "2024-01-04",
+    "service_thru": "2024-01-04",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "93000"
+    ],
+    "total_charge": 95.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00034",
+    "member_id": "PT_57795",
+    "policy_number": "MED-GLD-8175395",
+    "claim_type": "CMS1500",
+    "service_from": "2024-02-11",
+    "service_thru": "2024-02-11",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "99214"
+    ],
+    "total_charge": 185.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00007",
+    "member_id": "PT_62350",
+    "policy_number": "MED-SLV-4567281",
+    "claim_type": "CMS1500",
+    "service_from": "2025-01-01",
+    "service_thru": "2025-01-01",
+    "provider_npi": "NPI-8374651029",
+    "facility": "Advocate Illinois Masonic Medical Center",
+    "icd_primary": "S52.501A",
+    "cpt_codes": [
+      "93000",
+      "36415",
+      "99213"
+    ],
+    "total_charge": 250.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00045",
+    "member_id": "PT_62383",
+    "policy_number": "MED-SLV-4768844",
+    "claim_type": "CMS1500",
+    "service_from": "2023-06-03",
+    "service_thru": "2023-06-03",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "99213",
+      "99214"
+    ],
+    "total_charge": 305.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00047",
+    "member_id": "PT_62383",
+    "policy_number": "MED-SLV-4768844",
+    "claim_type": "CMS1500",
+    "service_from": "2023-06-08",
+    "service_thru": "2023-06-08",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "99214",
+      "36415",
+      "99213"
+    ],
+    "total_charge": 340.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00048",
+    "member_id": "PT_62383",
+    "policy_number": "MED-SLV-4768844",
+    "claim_type": "CMS1500",
+    "service_from": "2024-03-14",
+    "service_thru": "2024-03-14",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "85025",
+      "99214",
+      "36415"
+    ],
+    "total_charge": 275.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00046",
+    "member_id": "PT_62383",
+    "policy_number": "MED-SLV-4768844",
+    "claim_type": "CMS1500",
+    "service_from": "2024-06-28",
+    "service_thru": "2024-06-28",
+    "provider_npi": "NPI-3847561029",
+    "facility": "Northwestern Memorial Hospital",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "85025",
+      "93000",
+      "71046"
+    ],
+    "total_charge": 260.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00056",
+    "member_id": "PT_67125",
+    "policy_number": "MED-SLV-1327691",
+    "claim_type": "CMS1500",
+    "service_from": "2023-10-23",
+    "service_thru": "2023-10-23",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "99213",
+      "99214"
+    ],
+    "total_charge": 305.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00055",
+    "member_id": "PT_67125",
+    "policy_number": "MED-SLV-1327691",
+    "claim_type": "CMS1500",
+    "service_from": "2023-10-28",
+    "service_thru": "2023-10-28",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "71046",
+      "93000"
+    ],
+    "total_charge": 205.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00054",
+    "member_id": "PT_67125",
+    "policy_number": "MED-SLV-1327691",
+    "claim_type": "CMS1500",
+    "service_from": "2024-01-23",
+    "service_thru": "2024-01-23",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "93000"
+    ],
+    "total_charge": 95.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00057",
+    "member_id": "PT_67125",
+    "policy_number": "MED-SLV-1327691",
+    "claim_type": "CMS1500",
+    "service_from": "2024-07-02",
+    "service_thru": "2024-07-02",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "80053"
+    ],
+    "total_charge": 75.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00009",
+    "member_id": "PT_69470",
+    "policy_number": "MED-GLD-2065818",
+    "claim_type": "CMS1500",
+    "service_from": "2023-11-19",
+    "service_thru": "2023-11-19",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00010",
+    "member_id": "PT_69470",
+    "policy_number": "MED-GLD-2065818",
+    "claim_type": "CMS1500",
+    "service_from": "2024-04-08",
+    "service_thru": "2024-04-08",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00011",
+    "member_id": "PT_69470",
+    "policy_number": "MED-GLD-2065818",
+    "claim_type": "CMS1500",
+    "service_from": "2025-02-11",
+    "service_thru": "2025-02-11",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "85025",
+      "36415",
+      "99214"
+    ],
+    "total_charge": 275.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00008",
+    "member_id": "PT_69470",
+    "policy_number": "MED-GLD-2065818",
+    "claim_type": "CMS1500",
+    "service_from": "2025-04-22",
+    "service_thru": "2025-04-22",
+    "provider_npi": "NPI-7293847561",
+    "facility": "OSF Saint Francis Medical Center",
+    "icd_primary": "J01.90",
+    "cpt_codes": [
+      "99213"
+    ],
+    "total_charge": 120.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00018",
+    "member_id": "PT_71993",
+    "policy_number": "MED-GLD-4841005",
+    "claim_type": "CMS1500",
+    "service_from": "2024-07-22",
+    "service_thru": "2024-07-22",
+    "provider_npi": "NPI-1029384756",
+    "facility": "UI Health \u2013 University of Illinois Hospital",
+    "icd_primary": "M54.5",
+    "cpt_codes": [
+      "80053",
+      "99214",
+      "85025"
+    ],
+    "total_charge": 315.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00044",
+    "member_id": "PT_72021",
+    "policy_number": "MED-GLD-6049101",
+    "claim_type": "CMS1500",
+    "service_from": "2023-10-10",
+    "service_thru": "2023-10-10",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "N39.0",
+    "cpt_codes": [
+      "99213"
+    ],
+    "total_charge": 120.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00043",
+    "member_id": "PT_72021",
+    "policy_number": "MED-GLD-6049101",
+    "claim_type": "CMS1500",
+    "service_from": "2024-05-24",
+    "service_thru": "2024-05-24",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "N39.0",
+    "cpt_codes": [
+      "36415",
+      "85025"
+    ],
+    "total_charge": 90.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00074",
+    "member_id": "PT_74454",
+    "policy_number": "MED-GLD-9235577",
+    "claim_type": "CMS1500",
+    "service_from": "2023-10-27",
+    "service_thru": "2023-10-27",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "I25.10",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00050",
+    "member_id": "PT_81810",
+    "policy_number": "MED-GLD-8793853",
+    "claim_type": "CMS1500",
+    "service_from": "2024-04-27",
+    "service_thru": "2024-04-27",
+    "provider_npi": "NPI-4756102938",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00051",
+    "member_id": "PT_81810",
+    "policy_number": "MED-GLD-8793853",
+    "claim_type": "CMS1500",
+    "service_from": "2024-09-21",
+    "service_thru": "2024-09-21",
+    "provider_npi": "NPI-4756102938",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "36415",
+      "71046",
+      "85025"
+    ],
+    "total_charge": 200.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00049",
+    "member_id": "PT_81810",
+    "policy_number": "MED-GLD-8793853",
+    "claim_type": "CMS1500",
+    "service_from": "2025-02-03",
+    "service_thru": "2025-02-03",
+    "provider_npi": "NPI-4756102938",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "71046",
+      "85025",
+      "36415"
+    ],
+    "total_charge": 200.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00021",
+    "member_id": "PT_82132",
+    "policy_number": "MED-GLD-2016911",
+    "claim_type": "CMS1500",
+    "service_from": "2023-05-10",
+    "service_thru": "2023-05-10",
+    "provider_npi": "NPI-6102938475",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "36415",
+      "80053"
+    ],
+    "total_charge": 110.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00020",
+    "member_id": "PT_82132",
+    "policy_number": "MED-GLD-2016911",
+    "claim_type": "CMS1500",
+    "service_from": "2024-02-21",
+    "service_thru": "2024-02-21",
+    "provider_npi": "NPI-6102938475",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "93000",
+      "85025"
+    ],
+    "total_charge": 150.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00022",
+    "member_id": "PT_82132",
+    "policy_number": "MED-GLD-2016911",
+    "claim_type": "CMS1500",
+    "service_from": "2024-10-29",
+    "service_thru": "2024-10-29",
+    "provider_npi": "NPI-6102938475",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00019",
+    "member_id": "PT_82132",
+    "policy_number": "MED-GLD-2016911",
+    "claim_type": "CMS1500",
+    "service_from": "2024-11-28",
+    "service_thru": "2024-11-28",
+    "provider_npi": "NPI-6102938475",
+    "facility": "Rush University Medical Center",
+    "icd_primary": "M17.11",
+    "cpt_codes": [
+      "99213",
+      "36415",
+      "93000"
+    ],
+    "total_charge": 250.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00068",
+    "member_id": "PT_88139",
+    "policy_number": "MED-GLD-8563202",
+    "claim_type": "CMS1500",
+    "service_from": "2024-07-29",
+    "service_thru": "2024-07-29",
+    "provider_npi": "NPI-8374651029",
+    "facility": "Advocate Illinois Masonic Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "36415",
+      "99214"
+    ],
+    "total_charge": 220.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00067",
+    "member_id": "PT_88139",
+    "policy_number": "MED-GLD-8563202",
+    "claim_type": "CMS1500",
+    "service_from": "2024-07-30",
+    "service_thru": "2024-07-30",
+    "provider_npi": "NPI-8374651029",
+    "facility": "Advocate Illinois Masonic Medical Center",
+    "icd_primary": "K35.80",
+    "cpt_codes": [
+      "85025"
+    ],
+    "total_charge": 55.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00065",
+    "member_id": "PT_99687",
+    "policy_number": "MED-SLV-6218367",
+    "claim_type": "CMS1500",
+    "service_from": "2024-03-26",
+    "service_thru": "2024-03-26",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "85025",
+      "99214",
+      "36415"
+    ],
+    "total_charge": 275.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00064",
+    "member_id": "PT_99687",
+    "policy_number": "MED-SLV-6218367",
+    "claim_type": "CMS1500",
+    "service_from": "2024-04-04",
+    "service_thru": "2024-04-04",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "99214",
+      "36415",
+      "93000"
+    ],
+    "total_charge": 315.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00062",
+    "member_id": "PT_99687",
+    "policy_number": "MED-SLV-6218367",
+    "claim_type": "CMS1500",
+    "service_from": "2025-04-29",
+    "service_thru": "2025-04-29",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "99214",
+      "71046",
+      "93000"
+    ],
+    "total_charge": 390.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00063",
+    "member_id": "PT_99687",
+    "policy_number": "MED-SLV-6218367",
+    "claim_type": "CMS1500",
+    "service_from": "2025-06-26",
+    "service_thru": "2025-06-26",
+    "provider_npi": "NPI-1029384756",
+    "facility": "Loyola University Medical Center",
+    "icd_primary": "M75.100",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  },
+  {
+    "claim_number": "CLM-HIST-00006",
+    "member_id": "PT_99733",
+    "policy_number": "MED-GLD-3728882",
+    "claim_type": "CMS1500",
+    "service_from": "2024-12-08",
+    "service_thru": "2024-12-08",
+    "provider_npi": "NPI-6102938475",
+    "facility": "Advocate Christ Medical Center",
+    "icd_primary": "M54.5",
+    "cpt_codes": [
+      "36415"
+    ],
+    "total_charge": 35.0,
+    "status": "PAID"
+  }
+]

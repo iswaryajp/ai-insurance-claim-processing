@@ -1,0 +1,336 @@
+[
+  {
+    "doc_id": "claim_PT_20322",
+    "category": "claim_forms",
+    "case_cluster_id": "C_005",
+    "file_path": "dataset/claim_forms/claim_PT_20322.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "discharge_PT_19116",
+    "category": "discharge_summaries",
+    "case_cluster_id": "C_001",
+    "file_path": "dataset/discharge_summaries/discharge_PT_19116.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "fraud signal: readmission_30d",
+    "fraud_reason": "readmission_30d",
+    "edge_flags": []
+  },
+  {
+    "doc_id": "rx_PT_99733",
+    "category": "prescriptions",
+    "case_cluster_id": "C_002",
+    "file_path": "dataset/prescriptions/rx_PT_99733.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "fraud signal: date_conflict",
+    "fraud_reason": "date_conflict",
+    "edge_flags": []
+  },
+  {
+    "doc_id": "claim_PT_62350",
+    "category": "claim_forms",
+    "case_cluster_id": "C_003",
+    "file_path": "dataset/claim_forms/claim_PT_62350.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "fraud signal: proc_diag_mismatch",
+    "fraud_reason": "proc_diag_mismatch",
+    "edge_flags": []
+  },
+  {
+    "doc_id": "claim_PT_69470",
+    "category": "claim_forms",
+    "case_cluster_id": "C_004",
+    "file_path": "dataset/claim_forms/claim_PT_69470.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "fraud signal: amount_under_10k",
+    "fraud_reason": "amount_under_10k",
+    "edge_flags": []
+  },
+  {
+    "doc_id": "claim_PT_20322_dup",
+    "category": "claim_forms",
+    "case_cluster_id": "C_005",
+    "file_path": "dataset/claim_forms/claim_PT_20322_dup.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "fraud signal: duplicate_claim",
+    "fraud_reason": "duplicate_claim",
+    "edge_flags": [
+      "duplicate_of_claim_PT_20322"
+    ]
+  },
+  {
+    "doc_id": "id_PT_39451",
+    "category": "id_documents",
+    "case_cluster_id": "C_006",
+    "file_path": "dataset/id_documents/id_PT_39451.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "fraud signal: name_mismatch",
+    "fraud_reason": "name_mismatch",
+    "edge_flags": []
+  },
+  {
+    "doc_id": "id_PT_57795",
+    "category": "id_documents",
+    "case_cluster_id": "C_013",
+    "file_path": "dataset/id_documents/id_PT_57795.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "suspected tampering",
+    "fraud_reason": null,
+    "edge_flags": [
+      "tampered_id"
+    ]
+  },
+  {
+    "doc_id": "id_PT_62383",
+    "category": "id_documents",
+    "case_cluster_id": "C_018",
+    "file_path": "dataset/id_documents/id_PT_62383.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "suspected tampering",
+    "fraud_reason": null,
+    "edge_flags": [
+      "tampered_id"
+    ]
+  },
+  {
+    "doc_id": "id_PT_20745",
+    "category": "id_documents",
+    "case_cluster_id": "C_010",
+    "file_path": "dataset/id_documents/id_PT_20745.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "ID expired before treatment date",
+    "fraud_reason": null,
+    "edge_flags": [
+      "expired_id"
+    ]
+  },
+  {
+    "doc_id": "id_PT_47353",
+    "category": "id_documents",
+    "case_cluster_id": "C_011",
+    "file_path": "dataset/id_documents/id_PT_47353.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "ID expired before treatment date",
+    "fraud_reason": null,
+    "edge_flags": [
+      "expired_id"
+    ]
+  },
+  {
+    "doc_id": "id_PT_50538",
+    "category": "id_documents",
+    "case_cluster_id": "C_016",
+    "file_path": "dataset/id_documents/id_PT_50538.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": [
+      "expiring_soon_id"
+    ]
+  },
+  {
+    "doc_id": "claim_PT_82132",
+    "category": "claim_forms",
+    "case_cluster_id": "C_008",
+    "file_path": "dataset/claim_forms/claim_PT_82132.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "mandatory field missing",
+    "fraud_reason": null,
+    "edge_flags": [
+      "missing_fields"
+    ]
+  },
+  {
+    "doc_id": "claim_PT_17665",
+    "category": "claim_forms",
+    "case_cluster_id": "C_009",
+    "file_path": "dataset/claim_forms/claim_PT_17665.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "mandatory field missing",
+    "fraud_reason": null,
+    "edge_flags": [
+      "missing_fields"
+    ]
+  },
+  {
+    "doc_id": "claim_PT_71993",
+    "category": "claim_forms",
+    "case_cluster_id": "C_007",
+    "file_path": "dataset/claim_forms/claim_PT_71993.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "procedure excluded by policy",
+    "fraud_reason": null,
+    "edge_flags": [
+      "uncovered_procedure"
+    ]
+  },
+  {
+    "doc_id": "claim_PT_16658",
+    "category": "claim_forms",
+    "case_cluster_id": "C_012",
+    "file_path": "dataset/claim_forms/claim_PT_16658.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "procedure excluded by policy",
+    "fraud_reason": null,
+    "edge_flags": [
+      "uncovered_procedure"
+    ]
+  },
+  {
+    "doc_id": "rx_PT_71993",
+    "category": "prescriptions",
+    "case_cluster_id": "C_007",
+    "file_path": "dataset/prescriptions/rx_PT_71993.png",
+    "expected_decision": "REJECT",
+    "decision_reason": "mandatory field missing",
+    "fraud_reason": null,
+    "edge_flags": [
+      "missing_fields"
+    ]
+  },
+  {
+    "doc_id": "rx_PT_39451",
+    "category": "prescriptions",
+    "case_cluster_id": "C_006",
+    "file_path": "dataset/prescriptions/rx_PT_39451.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "illegible scan",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "rx_PT_45400",
+    "category": "prescriptions",
+    "case_cluster_id": "C_025",
+    "file_path": "dataset/prescriptions/rx_PT_45400.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "illegible scan",
+    "fraud_reason": null,
+    "edge_flags": [
+      "missing_fields"
+    ]
+  },
+  {
+    "doc_id": "unknown_blurry_scan_001",
+    "category": "unknown",
+    "case_cluster_id": null,
+    "file_path": "dataset/unknown/unknown_blurry_scan_001.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "unrecognised document type",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "unknown_bank_statement_001",
+    "category": "unknown",
+    "case_cluster_id": null,
+    "file_path": "dataset/unknown/unknown_bank_statement_001.png",
+    "expected_decision": "ESCALATE",
+    "decision_reason": "unrecognised document type",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "claim_PT_19116",
+    "category": "claim_forms",
+    "case_cluster_id": "C_001",
+    "file_path": "dataset/claim_forms/claim_PT_19116.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "claim_PT_99733",
+    "category": "claim_forms",
+    "case_cluster_id": "C_002",
+    "file_path": "dataset/claim_forms/claim_PT_99733.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "id_PT_19116",
+    "category": "id_documents",
+    "case_cluster_id": "C_001",
+    "file_path": "dataset/id_documents/id_PT_19116.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "id_PT_99733",
+    "category": "id_documents",
+    "case_cluster_id": "C_002",
+    "file_path": "dataset/id_documents/id_PT_99733.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "discharge_PT_99733",
+    "category": "discharge_summaries",
+    "case_cluster_id": "C_002",
+    "file_path": "dataset/discharge_summaries/discharge_PT_99733.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "discharge_PT_62350",
+    "category": "discharge_summaries",
+    "case_cluster_id": "C_003",
+    "file_path": "dataset/discharge_summaries/discharge_PT_62350.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "rx_PT_19116",
+    "category": "prescriptions",
+    "case_cluster_id": "C_001",
+    "file_path": "dataset/prescriptions/rx_PT_19116.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "rx_PT_62350",
+    "category": "prescriptions",
+    "case_cluster_id": "C_003",
+    "file_path": "dataset/prescriptions/rx_PT_62350.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "amend_PT_99733",
+    "category": "policy_amendments",
+    "case_cluster_id": "C_002",
+    "file_path": "dataset/policy_amendments/amend_PT_99733.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  },
+  {
+    "doc_id": "amend_PT_69470",
+    "category": "policy_amendments",
+    "case_cluster_id": "C_004",
+    "file_path": "dataset/policy_amendments/amend_PT_69470.png",
+    "expected_decision": "APPROVE",
+    "decision_reason": "no issues",
+    "fraud_reason": null,
+    "edge_flags": []
+  }
+]
